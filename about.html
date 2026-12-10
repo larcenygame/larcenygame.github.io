@@ -21,13 +21,13 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body class="about-page">
 
 <header id="nav" class="solid">
   <a href="index.html" class="brand"><img src="assets/larceny-logo.png" alt="Larceny: Rise to Power"></a>
-  <nav>
+  <nav onclick="document.getElementById('nav').classList.remove('open')">
     <a href="index.html#story">Story</a>
     <a href="index.html#gameplay">Gameplay</a>
     <a href="index.html#cast">Characters</a>
@@ -35,6 +35,7 @@
     <a href="about.html" aria-current="page">About</a>
   </nav>
   <a href="index.html#release" class="nav-pc">Coming to PC</a>
+  <button class="menu-btn" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><i></i><i></i><i></i></button>
 </header>
 
 <main class="about">

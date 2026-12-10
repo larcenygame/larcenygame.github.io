@@ -27,7 +27,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","name":"Larceny: Rise to Power","alternateName":"Larceny","url":"https://larcenygame.github.io/","image":"https://larcenygame.github.io/assets/og-image.jpg","description":"An open world crime game. Fresh out of prison, Jaceon Moss is set up by the mob and rises to power in Crown City.","genre":["Action","Open world","Crime"],"gamePlatform":["PC","Xbox"],"author":{"@type":"Organization","name":"Genie Interactive Games"},"publisher":{"@type":"Organization","name":"Genie Interactive Games"},"trailer":{"@type":"VideoObject","name":"Larceny: Rise to Power – Dev Footage","description":"In-development gameplay footage of Larceny: Rise to Power.","thumbnailUrl":"https://larcenygame.github.io/footage/larceny-thumb.jpg","contentUrl":"https://larcenygame.github.io/footage/crown-city-reveal-trailer.mp4","uploadDate":"2026-12-09","duration":"PT55S"}},{"@type":"WebSite","name":"Larceny: Rise to Power","url":"https://larcenygame.github.io/"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -35,7 +35,7 @@
 
 <header id="nav">
   <a href="#top" class="brand"><img src="assets/larceny-logo.png" alt="Larceny: Rise to Power"></a>
-  <nav>
+  <nav onclick="document.getElementById('nav').classList.remove('open')">
     <a href="#story">Story</a>
     <a href="#gameplay">Gameplay</a>
     <a href="#cast">Characters</a>
@@ -44,6 +44,7 @@
     <a href="about.html">About</a>
   </nav>
   <a href="#release" class="nav-pc">Coming to PC</a>
+  <button class="menu-btn" aria-label="Menu" aria-expanded="false" onclick="var n=document.getElementById('nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><i></i><i></i><i></i></button>
 </header>
 
 <!-- COVER: every element is a separate cut-out layer -->

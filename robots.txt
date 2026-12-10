@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://larcenygame.github.io/sitemap.xml

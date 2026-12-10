@@ -29,7 +29,8 @@ body.ready #loader{opacity:0;visibility:hidden}
 
 /* cover */
 .cover{position:relative;padding-top:64px;background:var(--ink)}
-.cover-img{display:block;width:100%;height:auto}
+.cover{overflow:hidden;isolation:isolate}.cover:before{content:"";position:absolute;inset:0;z-index:-1;background:url(assets/larceny-cover.webp) center/cover;filter:blur(40px) brightness(.45);transform:scale(1.15)}
+.cover-img{display:block;width:min(100%,calc((100vh - 64px) * 1.3333));height:auto;margin:0 auto;box-shadow:0 0 60px #000a}
 .pin{position:sticky;top:0;height:100vh;overflow:hidden;background:linear-gradient(#a30aa8,#5a0f9a 45%,var(--ink) 80%)}
 .stage{position:absolute;left:50%;top:max(56px,6vh);width:min(100vw,148vh);aspect-ratio:16/9;transform:translateX(-50%)}
 .sky{position:absolute;left:0;top:0;width:100%;height:64%;object-fit:cover}.water{position:absolute;left:0;top:59%;width:100%;height:41%;object-fit:cover;-webkit-mask-image:linear-gradient(transparent,#000 6%);mask-image:linear-gradient(transparent,#000 6%)}
